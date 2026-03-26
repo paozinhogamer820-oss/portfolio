@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<!-- Botão menu -->
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<!-- Overlay -->
+<div id="overlay" onclick="toggleMenu()"></div>
+
+<!-- Menu -->
+<nav id="menu">
+  <a href="#home" onclick="toggleMenu()">Home</a>
+  <a href="#projects" onclick="toggleMenu()">Projetos</a>
+  <a href="#skills" onclick="toggleMenu()">Skills</a>
+  <a href="#contact" onclick="toggleMenu()">Contato</a>
+</nav>
+
+<!-- HOME -->
+<header id="home">
+  <h1>Seu Nome</h1>
+  <p id="typing"></p>
+</header>
+
+<!-- PROJETOS -->
+<section id="projects">
+  <h2>🚀 Projetos</h2>
+
+  <div class="card">
+    <h3>Scanner Python</h3>
+    <p>Automação de testes de senha</p>
+  </div>
+
+  <div class="card">
+    <h3>Sistema Login</h3>
+    <p>Autenticação com banco de dados</p>
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>⚡ Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contact">
+  <h2>📩 Contato</h2>
+  <p>seuemail@email.com</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
